@@ -1,16 +1,17 @@
-# Blind Maze Solver — Autonomous Arduino Robot
+# 🤖 Blind Maze Solver — Autonomous Arduino Robot
 
-An autonomous maze-solving robot powered by an **Arduino Uno** that navigates unknown grid mazes in real time without pre-scanned maps. By combining a **5-sensor infrared (IR) array**, **right-hand-on-wall priority logic**, and **dead-reckoning $(x, y)$ coordinate tracking**, the robot detects junctions, tracks its spatial orientation, and finds the exit dynamically.
+An autonomous maze-solving robot powered by an **Arduino Uno** that navigates unknown grid mazes in real time without pre-scanned maps. By combining a **5-sensor infrared (IR) array**, **right-hand-on-wall priority logic**, and **dead-reckoning (x, y) coordinate tracking**, the robot detects junctions, tracks its spatial orientation, and finds the exit dynamically.
 
-## Simulation & Project Poster
+## 🎥 Simulation & Project Poster
 
-[Drag and drop your simulation .mp4 here on GitHub, or paste your unlisted YouTube link]
 
-**[View Full Project Poster (PDF)](docs/Final_Page.pdf)** *(Tip: Export `Final Page.pdf` as `poster_preview.png` and put `![Project Poster](media/poster_preview.png)` right here so visitors see your circuit schematic and maze diagram immediately!)*
+https://github.com/user-attachments/assets/74e54af1-9d31-46fa-9d02-f43f9654b184
+
+📄 **<img width="1920" height="1080" alt="Final Page" src="https://github.com/user-attachments/assets/c9f4fbf9-25a1-4fe6-b7f1-1f725a706a40" />**
 
 ---
 
-## How the Robot "Thinks"
+## 🧠 How the Robot "Thinks"
 
 Unlike maze solvers that pre-scan an entire map before moving, this robot makes real-time decisions at every intersection using three core systems:
 
@@ -23,13 +24,13 @@ At every detected junction, the robot evaluates available paths in strict priori
 1. **Turn Right** (if an open right path is detected)
 2. **Go Straight** (if right is unavailable)
 3. **Turn Left** (if right and straight are blocked)
-4. **U-Turn / Turn Around** (at dead-ends)
+4. **Turn Around** (at dead-ends)
 
 ### 3. Real-Time Coordinate & Orientation Tracking
 The robot maintains its live position on a Cartesian grid `(x, y)` alongside its cardinal facing direction (`North`, `East`, `South`, `West`):
 * **Starting State:** Initializes at `(0, 0)` facing a default cardinal direction.
 * **Rotation:** Left and right turns update the cardinal orientation (`N/E/S/W`) while holding coordinates steady until forward movement resumes.
-* **Translation:** Moving forward increments or decrements `x` or `y` based on current heading until the predefined **Goal Coordinate** is reached.
+* **Translation:** Moving forward updates `x` or `y` based on current heading until the predefined **Goal Coordinate** is reached.
 
 ---
 
@@ -38,12 +39,14 @@ The robot maintains its live position on a Cartesian grid `(x, y)` alongside its
 * **Microcontroller:** Arduino Uno
 * **Sensors:** 5× Infrared (IR) Line Sensors (`L`, `LM`, `M`, `RM`, `R`)
 * **Actuators & Drive:** 2× Hobby Gearmotors, 4-Wheel Chassis
-* **Power & Control:** L298N H-Bridge Motor Driver, 5V Voltage Regulator, 9V/5V Power Supply, 3× Breadboards
-* **Languages:** C++ (Arduino IDE)
+* **Power & Control:** H-Bridge Motor Driver, 5V Voltage Regulator, 9V/5V Power Supply, 3× Breadboards
+* **Language:** C++ (Arduino IDE)
 
 ---
 
-## Repository Contents
+## 📂 Repository Contents
 
-* **`src/`** – Arduino hardware control sketch and the interactive console simulation used to verify coordinate math and junction decision logic.
-* **`docs/Final_Page.pdf`** – Complete project poster featuring the Tinkercad wiring schematic, turn-state diagrams, maze path trace, and logic output.
+* **`your_arduino_file.ino`** – Arduino hardware control sketch for the 5-IR sensor array and H-bridge motor driver.
+* **`your_thinking_file.cpp`** – Interactive C++ console simulation verifying `(x, y)` coordinate tracking and junction turn priority.
+* **`Final Page.pdf`** – Complete project poster featuring the wiring schematic, turn-state diagrams, maze path trace, and logic output.
+* **`your_video_file.mp4`** – Simulation video demonstrating real-time maze navigation.
