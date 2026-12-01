@@ -46,7 +46,7 @@ The robot maintains its live position on a Cartesian grid `(x, y)` alongside its
 
 ## Repository Contents
 
-* **`maze_solving1.ino`** – Arduino hardware control sketch for the 5-IR sensor array and H-bridge motor driver.
+* **`maze_solving1.ino`** – Embedded Arduino firmware controlling the physical robot, polling the 5-IR sensor array, and driving the motors via the H-Bridge.
 * **`ThinkingProcess.cpp`** – Interactive C++ console simulation verifying `(x, y)` coordinate tracking and junction turn priority.
 * **`Final Page.pdf`** – Complete project poster featuring the wiring schematic, turn-state diagrams, maze path trace, and logic output.
 * **`Maze_Simulation.mp4`** – Simulation video demonstrating real-time maze navigation.
