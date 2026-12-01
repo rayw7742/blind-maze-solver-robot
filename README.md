@@ -7,7 +7,7 @@ An autonomous maze-solving robot powered by an **Arduino Uno** that navigates un
 
 https://github.com/user-attachments/assets/74e54af1-9d31-46fa-9d02-f43f9654b184
 
-📄 **<img width="1920" height="1080" alt="Final Page" src="https://github.com/user-attachments/assets/c9f4fbf9-25a1-4fe6-b7f1-1f725a706a40" />**
+**<img width="1920" height="1080" alt="Final Page" src="https://github.com/user-attachments/assets/c9f4fbf9-25a1-4fe6-b7f1-1f725a706a40" />**
 
 ---
 
