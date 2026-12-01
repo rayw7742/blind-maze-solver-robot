@@ -1,8 +1,8 @@
-# 🤖 Blind Maze Solver — Autonomous Arduino Robot
+# Blind Maze Solver — Autonomous Arduino Robot
 
 An autonomous maze-solving robot powered by an **Arduino Uno** that navigates unknown grid mazes in real time without pre-scanned maps. By combining a **5-sensor infrared (IR) array**, **right-hand-on-wall priority logic**, and **dead-reckoning (x, y) coordinate tracking**, the robot detects junctions, tracks its spatial orientation, and finds the exit dynamically.
 
-## 🎥 Simulation & Project Poster
+## Simulation & Project Poster
 
 
 https://github.com/user-attachments/assets/74e54af1-9d31-46fa-9d02-f43f9654b184
@@ -11,7 +11,7 @@ https://github.com/user-attachments/assets/74e54af1-9d31-46fa-9d02-f43f9654b184
 
 ---
 
-## 🧠 How the Robot "Thinks"
+## How the Robot "Thinks"
 
 Unlike maze solvers that pre-scan an entire map before moving, this robot makes real-time decisions at every intersection using three core systems:
 
@@ -34,7 +34,7 @@ The robot maintains its live position on a Cartesian grid `(x, y)` alongside its
 
 ---
 
-## 🛠️ Hardware Architecture
+## Hardware Architecture
 
 * **Microcontroller:** Arduino Uno
 * **Sensors:** 5× Infrared (IR) Line Sensors (`L`, `LM`, `M`, `RM`, `R`)
@@ -44,9 +44,9 @@ The robot maintains its live position on a Cartesian grid `(x, y)` alongside its
 
 ---
 
-## 📂 Repository Contents
+## Repository Contents
 
-* **`your_arduino_file.ino`** – Arduino hardware control sketch for the 5-IR sensor array and H-bridge motor driver.
-* **`your_thinking_file.cpp`** – Interactive C++ console simulation verifying `(x, y)` coordinate tracking and junction turn priority.
+* **`maze_solving1.ino`** – Arduino hardware control sketch for the 5-IR sensor array and H-bridge motor driver.
+* **`ThinkingProcess.cpp`** – Interactive C++ console simulation verifying `(x, y)` coordinate tracking and junction turn priority.
 * **`Final Page.pdf`** – Complete project poster featuring the wiring schematic, turn-state diagrams, maze path trace, and logic output.
-* **`your_video_file.mp4`** – Simulation video demonstrating real-time maze navigation.
+* **`Maze_Simulation.mp4`** – Simulation video demonstrating real-time maze navigation.
